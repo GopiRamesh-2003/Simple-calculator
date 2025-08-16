@@ -1,38 +1,65 @@
-.App {
-  text-align: center;
+#symbols{
+    background-color: hsl(41, 83%, 46%);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background : linear-gradient(140deg, rgb(199, 199, 203), rgb(20, 150, 186));
+}
+.calculator {
+    width: 300px;
+    height: 450px;
+    padding: 10px;
+    border-radius: 30px;
+    background-color: rgb(9, 9, 9);
+}
+form .textArea{
+    width: 250px;
+    height: 50px;
+    border-radius: 10 px;
+    display:flex ;
+    margin: 10px 0px 20px 10px;
+    /* text-align: flex-end; */
+    justify-content: flex-end;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+form .textArea input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: 0;
+    font-size: 30px;
+    color: white;
+    background-color: rgb(13, 13, 13);
+    text-align: right;
+    border-radius: 10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+form input {
+    width: 60px;
+    height: 60px;
+    border : none;
+    outline: 0;
+    font-size: 16px;
+    margin: 5px;
+    border-radius: 100px;
+    background-color: rgb(125, 125, 125);
+    color: white;
+    font-weight: bolder;
+    cursor: pointer; 
+
+}
+form input[type = " button"] :hover {
+    background-color: rgb(127, 29, 29);
+    /* color: rgb(0, 0, 0); */
 }
 
-.App-link {
-  color: #61dafb;
+form input.equal{
+    width: 130px;
+    font-size: 25px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
